@@ -1,0 +1,15 @@
+Namespace My
+
+    ' Settings.Designer.vb auto-generated
+    Partial Friend NotInheritable Class MySettings
+        Inherits Global.System.Configuration.ApplicationSettingsBase
+
+        Private Shared defaultInstance As MySettings = CType(Global.System.Configuration.ApplicationSettingsBase.Synchronized(New MySettings()), MySettings)
+
+        Public Shared ReadOnly Property [Default]() As MySettings
+            Get
+                Return defaultInstance
+            End Get
+        End Property
+    End Class
+End Namespace
